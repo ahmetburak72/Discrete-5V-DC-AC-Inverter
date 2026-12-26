@@ -11,6 +11,12 @@ This project turns a single **5V DC** supply into a **±4V square-wave AC** outp
 
 The two LEDs are connected in opposite directions, so they light up in turn as the current reverses.
 
+
+
+https://github.com/user-attachments/assets/2a9687d9-273a-4df1-875f-d8d5bde5891a
+
+
+
 ---
 
 ## What I Learned & Key Steps Taken
@@ -38,6 +44,12 @@ The two LEDs are connected in opposite directions, so they light up in turn as t
 * RB measured 67.5k, so the resistor was not the problem.
 * A capacitor measured 12 µF instead of 10 µF, which explains only part of it (0.58 s).
 * The rise time (24 ms) was also longer than expected. Both times depend on C, so I think the capacitors behave like about 15 µF in the circuit. I have not confirmed this with a separate test yet.
+
+
+
+https://github.com/user-attachments/assets/d561bc98-c32c-4f40-a1e5-48f1f6b6cbc0
+
+
 
 ---
 
